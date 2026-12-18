@@ -24,11 +24,26 @@ The prompt used to build this mod is available in two languages:
 
 ## Installation
 
-The mod's source is in the [`limit-bar/`](limit-bar/) folder. Copy it to `~/.claude/skills/limit-bar`, then start a new session:
+Clone the repository and run the install script. It copies the mod to `~/.claude/skills/limit-bar`. An existing copy is moved to a backup first.
 
 ```bash
 git clone https://github.com/Jensemann/claude-usage-bar.git
-cp -R claude-usage-bar/limit-bar ~/.claude/skills/limit-bar
+cd claude-usage-bar
+./install.sh
+```
+
+Or without cloning first, straight from the repository:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Jensemann/claude-usage-bar/main/install.sh | bash
+```
+
+Then start a new Claude Code session.
+
+To install by hand instead, copy the folder yourself:
+
+```bash
+cp -R limit-bar ~/.claude/skills/limit-bar
 ```
 
 Check that the mod loads:
