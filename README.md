@@ -24,7 +24,14 @@ The prompt used to build this mod is available in two languages:
 
 ## Installation
 
-Copy the folder to `~/.claude/skills/limit-bar` and start a new session. Check that the mod loads:
+The mod's source is in the [`limit-bar/`](limit-bar/) folder. Copy it to `~/.claude/skills/limit-bar`, then start a new session:
+
+```bash
+git clone https://github.com/Jensemann/claude-usage-bar.git
+cp -R claude-usage-bar/limit-bar ~/.claude/skills/limit-bar
+```
+
+Check that the mod loads:
 
 ```bash
 claude plugin list
